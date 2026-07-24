@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added support for LoongArch64. [#63](https://github.com/elastic/go-seccomp-bpf/pull/63)
+
 ### Changed
 
 - Update syscall table based on linux v6.16. [52](https://github.com/elastic/go-seccomp-bpf/pull/52)

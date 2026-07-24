@@ -442,8 +442,7 @@ func main() {
 	}
 }
 
-
-func buildLOONGARCH64(dir string)(*Arch,error){
+func buildLOONGARCH64(dir string) (*Arch, error) {
 	const (
 		headerPath = "/include/uapi/asm-generic/unistd.h"
 		sentinel   = "syscalls"
